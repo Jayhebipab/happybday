@@ -27,8 +27,8 @@
 
 const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
-  name: "Irene",
-  photo: "./img/irene.jpg",       // Place your photo in the img/ folder
+  name: "jillienne",
+  photo: "./img/siganda.png",       // Place your photo in the img/ folder
   music: "./music/hbd.mpeg",      // Place your music in the music/ folder
 
   // ── Theme Colors ──────────────────────────────────────────────
@@ -56,7 +56,6 @@ const CONFIG = {
     {
       type: "greeting",
       title: "Hi",
-      subtitle: "I really like your name btw!",
     },
     {
       type: "countdown",
@@ -85,22 +84,17 @@ const CONFIG = {
       bigLetters: "SO",
     },
     {
-      type: "quote",
-      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
-      author: "Oprah Winfrey",
-    },
-    {
       type: "stars",
-      count: 40,
+      count: 20,
     },
     {
       type: "balloons",
-      count: 25,
+      count: 20,
     },
     {
       type: "profile",
       wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+      wishText: "I'm glad you became part of my daily lobby. More wins and more games to come for us. Thanks for being my constant duo. ;)",
     },
     {
       type: "fireworks",
